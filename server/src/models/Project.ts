@@ -17,6 +17,7 @@ const projectSchema = new Schema(
     description: { type: String, trim: true, maxlength: 500, default: "" },
     owner: { type: Schema.Types.ObjectId, ref: "User", required: true },
     members: { type: [memberSchema], default: [] },
+    ticketCounter: { type: Number, default: 0 },
   },
   { timestamps: true }
 );
